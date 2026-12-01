@@ -1,0 +1,64 @@
+{
+  "month": "June",
+  "bird": "Ashy Prinia",
+  "scientific_name": "Prinia socialis",
+  "marathi_name": "राखी वटवट्या",
+  "photo": {
+    "title": "Ashy prinia kottayam.jpg",
+    "creator": "Tonynirappathu, colour adjustment by MPF",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashy_prinia_kottayam.jpg",
+    "changes": "Resized for the webpage without further cropping.",
+    "file": "bird.jpg",
+    "alt": "Ashy Prinia perched among green grasses in Kottayam, Kerala."
+  },
+  "audio": {
+    "title": "AshyPrinia.ogg",
+    "creator": "L. Shyamal",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:AshyPrinia.ogg",
+    "changes": "Full recording converted to MP3 without trimming. Audio remains CC BY-SA 3.0.",
+    "file": "bird-call.mp3"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=ashpri1&mediaType=audio",
+  "ebird_species_url": "https://ebird.org/species/ashpri1",
+  "checked": "2026-10-21",
+  "facts_sources": [
+    "https://en.wikipedia.org/wiki/Ashy_prinia",
+    "https://mr.wikisource.org/wiki/पान:E-Book_100_Common_Birds_in_Maharashtra_Marathi_(2).pdf/97"
+  ],
+  "additional_photos": [
+    {
+      "title": "Prinia socialis -Pune, Maharashtra, India-8.jpg",
+      "creator": "Yogendra Joshi",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Prinia_socialis_-Pune,_Maharashtra,_India-8.jpg",
+      "changes": "Wikimedia version with border and watermark removed. Recompressed without further cropping.",
+      "file": "bird-detail.jpg",
+      "section": "description-title",
+      "alt": "Ashy Prinia in Pune, showing its grey head, warm underparts and graduated tail."
+    },
+    {
+      "title": "Kakolu Scrub Forest (40360740873).jpg",
+      "creator": "Mike Prince",
+      "licence": "CC BY 2.0",
+      "alt": "Open scrub at Kakolu in Karnataka.",
+      "section": "habitat-title",
+      "file": "habitat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kakolu_Scrub_Forest_(40360740873).jpg",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Wikimedia image resized for the webpage without further cropping."
+    }
+  ],
+  "languages": {
+    "en": "index.html",
+    "mr": "index-mr.html"
+  },
+  "display_names": {
+    "en": "Ashy Prinia (राखी वटवट्या)",
+    "mr": "राखी वटवट्या (Ashy Prinia)"
+  }
+}
