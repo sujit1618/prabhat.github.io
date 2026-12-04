@@ -1,0 +1,33 @@
+file: bird.jpg
+title: Dinopium benghalense -central India-8.jpg
+source: https://commons.wikimedia.org/wiki/File:Dinopium_benghalense_-central_India-8.jpg
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Dinopium_benghalense_-central_India-8.jpg
+creator: Sumeet Moghe from Pune, india
+licence: CC BY 2.0
+licence_url: https://creativecommons.org/licenses/by/2.0
+changes: Resized to a maximum of 1200 pixels without additional cropping.
+
+file: bird-detail.jpg
+title: Black-rumped Flameback, Kundala Dam, Munnar, Kerala (28145929703).jpg
+source: https://commons.wikimedia.org/wiki/File:Black-rumped_Flameback,_Kundala_Dam,_Munnar,_Kerala_(28145929703).jpg
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/29/Black-rumped_Flameback%2C_Kundala_Dam%2C_Munnar%2C_Kerala_%2828145929703%29.jpg
+creator: Hari K  Patibanda
+licence: CC BY 2.0
+licence_url: https://creativecommons.org/licenses/by/2.0
+changes: Resized to a maximum of 1200 pixels without additional cropping.
+
+title: Banyan Tree 04.jpg
+creator: Herdaisymione
+licence: CC0 1.0
+file: habitat.jpg
+source: https://commons.wikimedia.org/wiki/File:Banyan_Tree_04.jpg
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: Wikimedia image resized for the webpage without further cropping.
+
+file: bird-call.mp3
+title: Black rumped flameback call 01.wav
+source: https://commons.wikimedia.org/wiki/File:Black_rumped_flameback_call_01.wav
+creator: Ganesh Mohan T
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0
+changes: Complete recording transcoded to MP3. No trimming or looping.

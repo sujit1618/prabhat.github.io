@@ -1,0 +1,55 @@
+{
+  "month": "February",
+  "year": 2027,
+  "bird": "Northern Shoveler",
+  "marathi_name": "थापट्या बदक",
+  "scientific_name": "Spatula clypeata",
+  "family": "Anatidae",
+  "checked": "2026-12-04",
+  "media": [
+    {
+      "file": "bird.jpg",
+      "title": "Northern shoveler male and female.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_shoveler_male_and_female.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Northern_shoveler_male_and_female.jpg",
+      "creator": "Nosferattus",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "file": "bird-detail.jpg",
+      "title": "Northern shoveler female.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_shoveler_female.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Northern_shoveler_female.jpg",
+      "creator": "Nosferattus",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "file": "habitat.jpg",
+      "title": "Wildfowl at Nalabana Bird Sanctuary (19834070340).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wildfowl_at_Nalabana_Bird_Sanctuary_(19834070340).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wildfowl_at_Nalabana_Bird_Sanctuary_%2819834070340%29.jpg",
+      "creator": "Mike Prince from Bangalore, India",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "file": "bird-call.mp3",
+      "title": "Northern shoveler.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_shoveler.ogg",
+      "creator": "Bubulcus",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Complete recording transcoded to MP3. No trimming or looping."
+    }
+  ],
+  "sources": {
+    "bird_profile": "https://en.wikipedia.org/wiki/Northern_shoveler",
+    "ebird": "https://ebird.org/species/norsho",
+    "marathi_reference": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}
