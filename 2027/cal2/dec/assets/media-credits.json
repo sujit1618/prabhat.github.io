@@ -8,24 +8,18 @@
   "checked": "2026-12-04",
   "media": [
     {
-      "file": "bird.jpg",
-      "title": "Red-whiskered Bulbul (50935078482).jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_(50935078482).jpg",
-      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Red-whiskered_Bulbul_%2850935078482%29.jpg",
-      "creator": "Mike Prince from Bangalore, India",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+      "file": "bird.webp",
+      "title": "Red-whiskered Bulbul_Manisha2.webp",
+      "source": "Photo supplied for the calendar",
+      "creator": "Dr Manisha Khismatrao",
+      "changes": "Original file embedded without cropping or recompression."
     },
     {
-      "file": "bird-detail.jpg",
-      "title": "Red-whiskered Bulbul (20816852253).jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_(20816852253).jpg",
-      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Red-whiskered_Bulbul_%2820816852253%29.jpg",
-      "creator": "Mike Prince from Bangalore, India",
-      "licence": "CC BY 2.0",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+      "file": "bird-detail.webp",
+      "title": "Red-whiskered Bulbul_Manisha.webp",
+      "source": "Photo supplied for the calendar",
+      "creator": "Dr Manisha Khismatrao",
+      "changes": "Original file embedded without cropping or recompression."
     },
     {
       "title": "Pycnonotus jocosus (1).jpg",

@@ -1,3 +1,9 @@
+file: bird-cover.webp
+title: NorthernShvler_Manisha.webp
+source: Photo supplied for the calendar
+creator: Dr Manisha Khismatrao
+changes: Original file embedded without cropping or recompression.
+
 file: bird.jpg
 title: Northern shoveler male and female.jpg
 source: https://commons.wikimedia.org/wiki/File:Northern_shoveler_male_and_female.jpg
