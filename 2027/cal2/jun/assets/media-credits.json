@@ -28,13 +28,14 @@
       "changes": "Resized to a maximum of 1200 pixels without additional cropping."
     },
     {
-      "title": "Banyan Tree 04.jpg",
-      "creator": "Herdaisymione",
-      "licence": "CC0 1.0",
-      "file": "habitat.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Banyan_Tree_04.jpg",
-      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "changes": "Wikimedia image resized for the webpage without further cropping."
+      "title": "Rose-ringed parakeet (Psittacula krameri borealis) male Jaipur.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(Psittacula_krameri_borealis)_male_Jaipur.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rose-ringed_parakeet_%28Psittacula_krameri_borealis%29_male_Jaipur.jpg",
+      "creator": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
     },
     {
       "file": "bird-call.mp3",

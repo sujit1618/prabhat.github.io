@@ -1,0 +1,25 @@
+file: bird.jpg
+title: An Asian Openbill Stork in Flight (50523503088).jpg
+source: https://commons.wikimedia.org/wiki/File:An_Asian_Openbill_Stork_in_Flight_(50523503088).jpg
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bd/An_Asian_Openbill_Stork_in_Flight_%2850523503088%29.jpg
+creator: Hari K  Patibanda
+licence: CC BY 2.0
+licence_url: https://creativecommons.org/licenses/by/2.0
+changes: Resized to a maximum of 1200 pixels without additional cropping.
+
+file: bird-detail.jpg
+title: Asian Openbill (Anastomus oscitans) Adult and juvenile.jpg
+source: https://commons.wikimedia.org/wiki/File:Asian_Openbill_(Anastomus_oscitans)_Adult_and_juvenile.jpg
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Asian_Openbill_%28Anastomus_oscitans%29_Adult_and_juvenile.jpg
+creator: Koshy Koshy from New Delhi, India
+licence: CC BY 2.0
+licence_url: https://creativecommons.org/licenses/by/2.0
+changes: Resized to a maximum of 1200 pixels without additional cropping.
+
+title: Terraced rice fields of Sikkim India.jpg
+creator: Anja Disseldorp
+licence: CC BY 2.0
+file: habitat.jpg
+source: https://commons.wikimedia.org/wiki/File:Terraced_rice_fields_of_Sikkim_India.jpg
+licence_url: https://creativecommons.org/licenses/by/2.0/
+changes: Wikimedia image resized for the webpage without further cropping.

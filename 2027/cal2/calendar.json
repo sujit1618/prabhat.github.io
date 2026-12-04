@@ -1,6 +1,6 @@
 [
   {
-    "folder": "01-january",
+    "folder": "jan",
     "month": "January",
     "bird": "Malabar Pied-Hornbill",
     "marathi_name": "मलाबारी कवड्या धनेश",
@@ -9,7 +9,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "02-february",
+    "folder": "feb",
     "month": "February",
     "bird": "Northern Shoveler",
     "marathi_name": "थापट्या बदक",
@@ -18,7 +18,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "03-march",
+    "folder": "mar",
     "month": "March",
     "bird": "Asian Openbill",
     "marathi_name": "उघड्या चोचीचा करकोचा",
@@ -27,7 +27,7 @@
     "embedded_recording": false
   },
   {
-    "folder": "04-april",
+    "folder": "apr",
     "month": "April",
     "bird": "Asian Woolly-necked Stork",
     "marathi_name": "पांढऱ्या मानेचा करकोचा",
@@ -36,7 +36,7 @@
     "embedded_recording": false
   },
   {
-    "folder": "05-may",
+    "folder": "may",
     "month": "May",
     "bird": "Scaly-breasted Munia",
     "marathi_name": "ठिपकेवाली मनोली",
@@ -45,7 +45,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "06-june",
+    "folder": "jun",
     "month": "June",
     "bird": "Rose-ringed Parakeet",
     "marathi_name": "कंठी पोपट",
@@ -54,7 +54,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "07-july",
+    "folder": "jul",
     "month": "July",
     "bird": "Black-rumped Flameback",
     "marathi_name": "छोटा सोनपाठी सुतार",
@@ -63,7 +63,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "08-august",
+    "folder": "aug",
     "month": "August",
     "bird": "Grey Heron",
     "marathi_name": "राखी बगळा",
@@ -72,7 +72,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "09-september",
+    "folder": "sep",
     "month": "September",
     "bird": "Black-tailed Godwit",
     "marathi_name": "काळ्या शेपटीचा पाणटिवळा",
@@ -81,7 +81,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "10-october",
+    "folder": "oct",
     "month": "October",
     "bird": "Greater Flamingo",
     "marathi_name": "मोठा रोहित",
@@ -90,7 +90,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "11-november",
+    "folder": "nov",
     "month": "November",
     "bird": "Grey Francolin",
     "marathi_name": "राखी तित्तिर",
@@ -99,7 +99,7 @@
     "embedded_recording": true
   },
   {
-    "folder": "12-december",
+    "folder": "dec",
     "month": "December",
     "bird": "Red-whiskered Bulbul",
     "marathi_name": "शिपाई बुलबुल",

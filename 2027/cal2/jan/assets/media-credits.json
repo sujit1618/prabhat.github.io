@@ -18,23 +18,24 @@
       "changes": "Resized to a maximum of 1200 pixels without additional cropping."
     },
     {
-      "file": "bird-detail.jpg",
-      "title": "007 (8) Malabar pied hornbill.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:007_(8)_Malabar_pied_hornbill.jpg",
-      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/007_%288%29_Malabar_pied_hornbill.jpg",
-      "creator": "Drsssuresh1961",
-      "licence": "CC0",
-      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+      "title": "Malabar pied hornbill (Anthracoceros coronatus) male.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_male.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Malabar_pied_hornbill_%28Anthracoceros_coronatus%29_male.jpg",
+      "creator": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "bird-detail.jpg"
     },
     {
-      "title": "Evergreen Forest Kerala India.jpg",
-      "creator": "Davidvraju",
-      "licence": "CC0 1.0",
-      "file": "habitat.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Evergreen_Forest_Kerala_India.jpg",
-      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "changes": "Wikimedia image resized for the webpage without further cropping."
+      "title": "Malabar pied hornbill (Anthracoceros coronatus) female in flight.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_female_in_flight.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Malabar_pied_hornbill_%28Anthracoceros_coronatus%29_female_in_flight.jpg",
+      "creator": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
     },
     {
       "file": "bird-call.mp3",

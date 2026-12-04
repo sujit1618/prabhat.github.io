@@ -1,25 +1,46 @@
-file: bird.jpg
-title: 00a7 Woolly-necked stork.jpg
-source: https://commons.wikimedia.org/wiki/File:00a7_Woolly-necked_stork.jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/3/38/00a7_Woolly-necked_stork.jpg
-creator: Drsssuresh1961
-licence: CC0
-licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-file: bird-detail.jpg
-title: 00A10 Woolly-necked stork.jpg
-source: https://commons.wikimedia.org/wiki/File:00A10_Woolly-necked_stork.jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/7/71/00A10_Woolly-necked_stork.jpg
-creator: Drsssuresh1961
-licence: CC0
-licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-title: Terraced rice fields of Sikkim India.jpg
-creator: Anja Disseldorp
-licence: CC BY 2.0
-file: habitat.jpg
-source: https://commons.wikimedia.org/wiki/File:Terraced_rice_fields_of_Sikkim_India.jpg
-licence_url: https://creativecommons.org/licenses/by/2.0/
-changes: Wikimedia image resized for the webpage without further cropping.
+{
+  "month": "April",
+  "year": 2027,
+  "bird": "Asian Woolly-necked Stork",
+  "marathi_name": "पांढऱ्या मानेचा करकोचा",
+  "scientific_name": "Ciconia episcopus",
+  "family": "Ciconiidae",
+  "checked": "2026-12-04",
+  "media": [
+    {
+      "file": "bird.jpg",
+      "title": "00a7 Woolly-necked stork.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:00a7_Woolly-necked_stork.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/00a7_Woolly-necked_stork.jpg",
+      "creator": "Drsssuresh1961",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "file": "bird-detail.jpg",
+      "title": "00A10 Woolly-necked stork.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:00A10_Woolly-necked_stork.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/00A10_Woolly-necked_stork.jpg",
+      "creator": "Drsssuresh1961",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "title": "White necked stork (Ciconia episcopus) 21-Mar-2007 7-37-51 AM 21-Mar-2007 7-37-52.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:White_necked_stork_(Ciconia_episcopus)_21-Mar-2007_7-37-51_AM_21-Mar-2007_7-37-52.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/White_necked_stork_%28Ciconia_episcopus%29_21-Mar-2007_7-37-51_AM_21-Mar-2007_7-37-52.JPG",
+      "creator": "Kaippally",
+      "licence": "CC BY 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
+    }
+  ],
+  "sources": {
+    "bird_profile": "https://en.wikipedia.org/wiki/Asian_woolly-necked_stork",
+    "ebird": "https://ebird.org/species/wonsto1",
+    "marathi_reference": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

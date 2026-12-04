@@ -1,33 +1,55 @@
-file: bird.jpg
-title: Rose-ringed parakeet (33907361984).jpg
-source: https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(33907361984).jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Rose-ringed_parakeet_%2833907361984%29.jpg
-creator: lonelyshrimp
-licence: CC0
-licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-file: bird-detail.jpg
-title: Rose-ringed parakeet (51758831078).jpg
-source: https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(51758831078).jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Rose-ringed_parakeet_%2851758831078%29.jpg
-creator: Kandukuru Nagarjun from Bangalore, India
-licence: CC BY 2.0
-licence_url: https://creativecommons.org/licenses/by/2.0
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-title: Banyan Tree 04.jpg
-creator: Herdaisymione
-licence: CC0 1.0
-file: habitat.jpg
-source: https://commons.wikimedia.org/wiki/File:Banyan_Tree_04.jpg
-licence_url: https://creativecommons.org/publicdomain/zero/1.0/
-changes: Wikimedia image resized for the webpage without further cropping.
-
-file: bird-call.mp3
-title: Halsbandsittich.ogg
-source: https://commons.wikimedia.org/wiki/File:Halsbandsittich.ogg
-creator: own source
-licence: CC0
-licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-changes: Complete recording transcoded to MP3. No trimming or looping.
+{
+  "month": "June",
+  "year": 2027,
+  "bird": "Rose-ringed Parakeet",
+  "marathi_name": "कंठी पोपट",
+  "scientific_name": "Psittacula krameri",
+  "family": "Psittaculidae",
+  "checked": "2026-12-04",
+  "media": [
+    {
+      "file": "bird.jpg",
+      "title": "Rose-ringed parakeet (33907361984).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(33907361984).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Rose-ringed_parakeet_%2833907361984%29.jpg",
+      "creator": "lonelyshrimp",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "file": "bird-detail.jpg",
+      "title": "Rose-ringed parakeet (51758831078).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(51758831078).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Rose-ringed_parakeet_%2851758831078%29.jpg",
+      "creator": "Kandukuru Nagarjun from Bangalore, India",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "title": "Rose-ringed parakeet (Psittacula krameri borealis) male Jaipur.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(Psittacula_krameri_borealis)_male_Jaipur.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rose-ringed_parakeet_%28Psittacula_krameri_borealis%29_male_Jaipur.jpg",
+      "creator": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
+    },
+    {
+      "file": "bird-call.mp3",
+      "title": "Halsbandsittich.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Halsbandsittich.ogg",
+      "creator": "own source",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Complete recording transcoded to MP3. No trimming or looping."
+    }
+  ],
+  "sources": {
+    "bird_profile": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet",
+    "ebird": "https://ebird.org/species/rorpar",
+    "marathi_reference": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

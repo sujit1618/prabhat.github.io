@@ -1,0 +1,110 @@
+[
+  {
+    "folder": "01-january",
+    "month": "January",
+    "bird": "Malabar Pied-Hornbill",
+    "marathi_name": "मलाबारी कवड्या धनेश",
+    "scientific_name": "Anthracoceros coronatus",
+    "ebird": "https://ebird.org/species/maphor1",
+    "embedded_recording": true
+  },
+  {
+    "folder": "02-february",
+    "month": "February",
+    "bird": "Northern Shoveler",
+    "marathi_name": "थापट्या बदक",
+    "scientific_name": "Spatula clypeata",
+    "ebird": "https://ebird.org/species/norsho",
+    "embedded_recording": true
+  },
+  {
+    "folder": "03-march",
+    "month": "March",
+    "bird": "Asian Openbill",
+    "marathi_name": "उघड्या चोचीचा करकोचा",
+    "scientific_name": "Anastomus oscitans",
+    "ebird": "https://ebird.org/species/asiope1",
+    "embedded_recording": false
+  },
+  {
+    "folder": "04-april",
+    "month": "April",
+    "bird": "Asian Woolly-necked Stork",
+    "marathi_name": "पांढऱ्या मानेचा करकोचा",
+    "scientific_name": "Ciconia episcopus",
+    "ebird": "https://ebird.org/species/wonsto1",
+    "embedded_recording": false
+  },
+  {
+    "folder": "05-may",
+    "month": "May",
+    "bird": "Scaly-breasted Munia",
+    "marathi_name": "ठिपकेवाली मनोली",
+    "scientific_name": "Lonchura punctulata",
+    "ebird": "https://ebird.org/species/nutman",
+    "embedded_recording": true
+  },
+  {
+    "folder": "06-june",
+    "month": "June",
+    "bird": "Rose-ringed Parakeet",
+    "marathi_name": "कंठी पोपट",
+    "scientific_name": "Psittacula krameri",
+    "ebird": "https://ebird.org/species/rorpar",
+    "embedded_recording": true
+  },
+  {
+    "folder": "07-july",
+    "month": "July",
+    "bird": "Black-rumped Flameback",
+    "marathi_name": "छोटा सोनपाठी सुतार",
+    "scientific_name": "Dinopium benghalense",
+    "ebird": "https://ebird.org/species/bkrfla1",
+    "embedded_recording": true
+  },
+  {
+    "folder": "08-august",
+    "month": "August",
+    "bird": "Grey Heron",
+    "marathi_name": "राखी बगळा",
+    "scientific_name": "Ardea cinerea",
+    "ebird": "https://ebird.org/species/graher1",
+    "embedded_recording": true
+  },
+  {
+    "folder": "09-september",
+    "month": "September",
+    "bird": "Black-tailed Godwit",
+    "marathi_name": "काळ्या शेपटीचा पाणटिवळा",
+    "scientific_name": "Limosa limosa",
+    "ebird": "https://ebird.org/species/bktgod",
+    "embedded_recording": true
+  },
+  {
+    "folder": "10-october",
+    "month": "October",
+    "bird": "Greater Flamingo",
+    "marathi_name": "मोठा रोहित",
+    "scientific_name": "Phoenicopterus roseus",
+    "ebird": "https://ebird.org/species/grefla3",
+    "embedded_recording": true
+  },
+  {
+    "folder": "11-november",
+    "month": "November",
+    "bird": "Grey Francolin",
+    "marathi_name": "राखी तित्तिर",
+    "scientific_name": "Ortygornis pondicerianus",
+    "ebird": "https://ebird.org/species/gryfra",
+    "embedded_recording": true
+  },
+  {
+    "folder": "12-december",
+    "month": "December",
+    "bird": "Red-whiskered Bulbul",
+    "marathi_name": "शिपाई बुलबुल",
+    "scientific_name": "Pycnonotus jocosus",
+    "ebird": "https://ebird.org/species/rewbul",
+    "embedded_recording": true
+  }
+]

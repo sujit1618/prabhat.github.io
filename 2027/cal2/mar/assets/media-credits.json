@@ -28,13 +28,14 @@
       "changes": "Resized to a maximum of 1200 pixels without additional cropping."
     },
     {
-      "title": "Terraced rice fields of Sikkim India.jpg",
-      "creator": "Anja Disseldorp",
-      "licence": "CC BY 2.0",
-      "file": "habitat.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Terraced_rice_fields_of_Sikkim_India.jpg",
-      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Wikimedia image resized for the webpage without further cropping."
+      "title": "Anastomus oscitans - Bueng Boraphet.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anastomus_oscitans_-_Bueng_Boraphet.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Anastomus_oscitans_-_Bueng_Boraphet.jpg",
+      "creator": "JJ Harrison (https://www.jjharrison.com.au/)",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
     }
   ],
   "sources": {

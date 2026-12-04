@@ -1,33 +1,55 @@
-file: bird.jpg
-title: 008 (4) Malabar pied hornbill.jpg
-source: https://commons.wikimedia.org/wiki/File:008_(4)_Malabar_pied_hornbill.jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/a/a6/008_%284%29_Malabar_pied_hornbill.jpg
-creator: Drsssuresh1961
-licence: CC0
-licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-file: bird-detail.jpg
-title: 007 (8) Malabar pied hornbill.jpg
-source: https://commons.wikimedia.org/wiki/File:007_(8)_Malabar_pied_hornbill.jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/5/50/007_%288%29_Malabar_pied_hornbill.jpg
-creator: Drsssuresh1961
-licence: CC0
-licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-title: Evergreen Forest Kerala India.jpg
-creator: Davidvraju
-licence: CC0 1.0
-file: habitat.jpg
-source: https://commons.wikimedia.org/wiki/File:Evergreen_Forest_Kerala_India.jpg
-licence_url: https://creativecommons.org/publicdomain/zero/1.0/
-changes: Wikimedia image resized for the webpage without further cropping.
-
-file: bird-call.mp3
-title: Malabar pied hornbill call recorded in May 2014 at Netravali, Goa.wav
-source: https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_call_recorded_in_May_2014_at_Netravali,_Goa.wav
-creator: Sharadapte
-licence: CC BY-SA 4.0
-licence_url: https://creativecommons.org/licenses/by-sa/4.0
-changes: Complete recording transcoded to MP3. No trimming or looping.
+{
+  "month": "January",
+  "year": 2027,
+  "bird": "Malabar Pied-Hornbill",
+  "marathi_name": "मलाबारी कवड्या धनेश",
+  "scientific_name": "Anthracoceros coronatus",
+  "family": "Bucerotidae",
+  "checked": "2026-12-04",
+  "media": [
+    {
+      "file": "bird.jpg",
+      "title": "008 (4) Malabar pied hornbill.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:008_(4)_Malabar_pied_hornbill.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/008_%284%29_Malabar_pied_hornbill.jpg",
+      "creator": "Drsssuresh1961",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "title": "Malabar pied hornbill (Anthracoceros coronatus) male.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_male.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Malabar_pied_hornbill_%28Anthracoceros_coronatus%29_male.jpg",
+      "creator": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "bird-detail.jpg"
+    },
+    {
+      "title": "Malabar pied hornbill (Anthracoceros coronatus) female in flight.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_female_in_flight.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Malabar_pied_hornbill_%28Anthracoceros_coronatus%29_female_in_flight.jpg",
+      "creator": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
+    },
+    {
+      "file": "bird-call.mp3",
+      "title": "Malabar pied hornbill call recorded in May 2014 at Netravali, Goa.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_call_recorded_in_May_2014_at_Netravali,_Goa.wav",
+      "creator": "Sharadapte",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Complete recording transcoded to MP3. No trimming or looping."
+    }
+  ],
+  "sources": {
+    "bird_profile": "https://en.wikipedia.org/wiki/Malabar_pied_hornbill",
+    "ebird": "https://ebird.org/species/maphor1",
+    "marathi_reference": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

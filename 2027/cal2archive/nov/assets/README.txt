@@ -1,0 +1,1 @@
+Images, fonts and any recording are embedded in both HTML files for offline use. These asset copies are included for reuse. Media sources, authors, licences and changes are in MEDIA-CREDITS.txt and media-credits.json. Audio licences apply to the recordings, not to the page layout. The two stork pages link to eBird for sound exploration.

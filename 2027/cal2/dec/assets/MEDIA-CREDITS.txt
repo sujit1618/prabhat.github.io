@@ -1,33 +1,55 @@
-file: bird.jpg
-title: Red-whiskered Bulbul (50935078482).jpg
-source: https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_(50935078482).jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/3/34/Red-whiskered_Bulbul_%2850935078482%29.jpg
-creator: Mike Prince from Bangalore, India
-licence: CC BY 2.0
-licence_url: https://creativecommons.org/licenses/by/2.0
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-file: bird-detail.jpg
-title: Red-whiskered Bulbul (20816852253).jpg
-source: https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_(20816852253).jpg
-original_url: https://upload.wikimedia.org/wikipedia/commons/3/3e/Red-whiskered_Bulbul_%2820816852253%29.jpg
-creator: Mike Prince from Bangalore, India
-licence: CC BY 2.0
-licence_url: https://creativecommons.org/licenses/by/2.0
-changes: Resized to a maximum of 1200 pixels without additional cropping.
-
-title: Banyan Tree 04.jpg
-creator: Herdaisymione
-licence: CC0 1.0
-file: habitat.jpg
-source: https://commons.wikimedia.org/wiki/File:Banyan_Tree_04.jpg
-licence_url: https://creativecommons.org/publicdomain/zero/1.0/
-changes: Wikimedia image resized for the webpage without further cropping.
-
-file: bird-call.mp3
-title: 181021 0020 Red-whiskered Bulbul.wav
-source: https://commons.wikimedia.org/wiki/File:181021_0020_Red-whiskered_Bulbul.wav
-creator: T. R. Shankar Raman
-licence: CC BY-SA 4.0
-licence_url: https://creativecommons.org/licenses/by-sa/4.0
-changes: Complete recording transcoded to MP3. No trimming or looping.
+{
+  "month": "December",
+  "year": 2027,
+  "bird": "Red-whiskered Bulbul",
+  "marathi_name": "शिपाई बुलबुल",
+  "scientific_name": "Pycnonotus jocosus",
+  "family": "Pycnonotidae",
+  "checked": "2026-12-04",
+  "media": [
+    {
+      "file": "bird.jpg",
+      "title": "Red-whiskered Bulbul (50935078482).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_(50935078482).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Red-whiskered_Bulbul_%2850935078482%29.jpg",
+      "creator": "Mike Prince from Bangalore, India",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "file": "bird-detail.jpg",
+      "title": "Red-whiskered Bulbul (20816852253).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_(20816852253).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Red-whiskered_Bulbul_%2820816852253%29.jpg",
+      "creator": "Mike Prince from Bangalore, India",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized to a maximum of 1200 pixels without additional cropping."
+    },
+    {
+      "title": "Pycnonotus jocosus (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pycnonotus_jocosus_(1).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Pycnonotus_jocosus_%281%29.jpg",
+      "creator": "Charles Lam from Hong Kong, China",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
+    },
+    {
+      "file": "bird-call.mp3",
+      "title": "181021 0020 Red-whiskered Bulbul.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:181021_0020_Red-whiskered_Bulbul.wav",
+      "creator": "T. R. Shankar Raman",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Complete recording transcoded to MP3. No trimming or looping."
+    }
+  ],
+  "sources": {
+    "bird_profile": "https://en.wikipedia.org/wiki/Red-whiskered_bulbul",
+    "ebird": "https://ebird.org/species/rewbul",
+    "marathi_reference": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}
