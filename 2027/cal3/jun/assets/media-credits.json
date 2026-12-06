@@ -1,0 +1,46 @@
+{
+  "bird": "Scaly-breasted Munia",
+  "marathi_name": "ठिपकेवाली मनोली",
+  "scientific_name": "Lonchura punctulata",
+  "edition": "cal3",
+  "calendar_label": "June 2027",
+  "photo": {
+    "title": "Scaly-breasted Munia (iNaturalist photo 402725027)",
+    "creator": "Sunny Joseph",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/402725027",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Scaly-breasted Munia (iNaturalist photo 213543654)",
+      "creator": "no rights reserved",
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ref": "https://www.inaturalist.org/photos/213543654",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Scaly-breasted Munia (iNaturalist photo 156781599)",
+      "creator": "Surabhi Srivastava",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/156781599",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Scaly-breasted Munia (iNaturalist sound 2236806)",
+    "creator": "MIMI",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/416143663",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=nutman&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/nutman",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "bird": "Indian Eagle-Owl",
+  "marathi_name": "हमा घुबड",
+  "scientific_name": "Bubo bengalensis",
+  "edition": "cal3",
+  "calendar_label": "October 2027",
+  "photo": {
+    "title": "Indian Eagle-Owl (iNaturalist photo 327195828)",
+    "creator": "Parth Kansara",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/327195828",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Indian Eagle-Owl (iNaturalist photo 148008456)",
+      "creator": "Paulmathi Vinod",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/148008456",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Indian Eagle-Owl (iNaturalist photo 464779263)",
+      "creator": "Pål A. Olsvik",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/464779263",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Indian Eagle-Owl (iNaturalist sound 2145270)",
+    "creator": "Jagdish Singh Negi",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/396964449",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=roeowl1&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/roeowl1",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

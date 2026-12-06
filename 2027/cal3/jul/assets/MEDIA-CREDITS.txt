@@ -1,0 +1,41 @@
+{
+  "bird": "Indian Roller",
+  "marathi_name": "तास",
+  "scientific_name": "Coracias benghalensis",
+  "edition": "cal3",
+  "calendar_label": "July 2027",
+  "photo": {
+    "title": "Indian Roller (iNaturalist photo 591298700)",
+    "creator": "Tejas M",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/591298700",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Indian Roller (iNaturalist photo 307026799)",
+      "creator": "Parth Kansara",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/307026799",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Indian Roller (Coracias benghalensis)2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Roller_(Coracias_benghalensis)2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Indian_Roller_%28Coracias_benghalensis%292.jpg",
+      "creator": "Koshyk",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
+    }
+  ],
+  "audio": null,
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=indrol2&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/indrol2",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

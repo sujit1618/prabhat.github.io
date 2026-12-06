@@ -1,0 +1,48 @@
+{
+  "bird": "Common Kingfisher",
+  "marathi_name": "छोटा खंड्या",
+  "scientific_name": "Alcedo atthis",
+  "edition": "cal3",
+  "calendar_label": "February 2027",
+  "photo": {
+    "title": "Common Kingfisher (iNaturalist photo 588065652)",
+    "creator": "egorbirder",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/588065652",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Common Kingfisher (iNaturalist photo 595844643)",
+      "creator": "white_cheeked_barbet",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/595844643",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Alcedo atthis - Riserve naturali e aree contigue della fascia fluviale del Po.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-_Riserve_naturali_e_aree_contigue_della_fascia_fluviale_del_Po.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Alcedo_atthis_-_Riserve_naturali_e_aree_contigue_della_fascia_fluviale_del_Po.jpg",
+      "creator": "Luca Casale",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized to a maximum of 1200 pixels without cropping.",
+      "file": "habitat.jpg"
+    }
+  ],
+  "audio": {
+    "title": "Common kingfisher call recorded in December 2015 at Anjarle, Ratnagiri.wav",
+    "creator": "Sharad Apte (Sharadapte)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_kingfisher_call_recorded_in_December_2015_at_Anjarle%2C_Ratnagiri.wav",
+    "changes": "MP3 format; complete recording, untrimmed. Audio remains CC BY-SA 4.0."
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=comkin1&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/comkin1",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

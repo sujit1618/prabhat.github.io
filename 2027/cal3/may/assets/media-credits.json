@@ -1,0 +1,46 @@
+{
+  "bird": "Indian Peafowl",
+  "marathi_name": "मोर",
+  "scientific_name": "Pavo cristatus",
+  "edition": "cal3",
+  "calendar_label": "May 2027",
+  "photo": {
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Praveenp",
+    "ref": "https://commons.wikimedia.org/wiki/File:Indian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG",
+    "title": "Indian Peacock in Tholpetty Wildlife Sanctuary 01.JPG",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Indian Peafowl (iNaturalist photo 344972179)",
+      "creator": "Mitul and Vijul Singh",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/344972179",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Indian Peafowl (iNaturalist photo 182159427)",
+      "creator": "T R Shankar Raman",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/182159427",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Indian Peafowl (iNaturalist sound 2176617)",
+    "creator": "ginko14",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/404173022",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=compea&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/compea",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "bird": "Pheasant-tailed Jacana",
+  "marathi_name": "लांब शेपटीचा कमळपक्षी",
+  "scientific_name": "Hydrophasianus chirurgus",
+  "edition": "cal3",
+  "calendar_label": "August 2027",
+  "photo": {
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Charles J. Sharp",
+    "ref": "https://commons.wikimedia.org/wiki/File:Pheasant-tailed_jacanas_(Hydrophasianus_chirurgus)_pair_cr.jpg",
+    "title": "Pheasant-tailed jacanas (Hydrophasianus chirurgus) pair cr.jpg",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Pheasant-tailed Jacana (iNaturalist photo 610153283)",
+      "creator": "Tejas M",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/610153283",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Pheasant-tailed Jacana (iNaturalist photo 349662227)",
+      "creator": "Navaneeth Sini George",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/349662227",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Pheasant-tailed Jacana (iNaturalist sound 2073884)",
+    "creator": "MIMI",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/381766213",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=phtjac1&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/phtjac1",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

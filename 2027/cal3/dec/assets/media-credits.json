@@ -1,0 +1,39 @@
+{
+  "bird": "Malabar Pied-Hornbill",
+  "marathi_name": "मलबार कवड्या धनेश",
+  "scientific_name": "Anthracoceros coronatus",
+  "edition": "cal3",
+  "calendar_label": "December 2027",
+  "photo": {
+    "title": "Malabar Pied-Hornbill (iNaturalist photo 185164952)",
+    "creator": "Meghaa",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/185164952",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Malabar Pied-Hornbill (iNaturalist photo 232126481)",
+      "creator": "Shiva Shenoy",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/232126481",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Malabar Pied-Hornbill (iNaturalist photo 112608098)",
+      "creator": "Dinesh Valke",
+      "licence": "CC BY SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "ref": "https://www.inaturalist.org/photos/112608098",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": null,
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=maphor1&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/maphor1",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

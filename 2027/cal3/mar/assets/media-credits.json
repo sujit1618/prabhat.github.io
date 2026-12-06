@@ -1,0 +1,47 @@
+{
+  "bird": "Bar-headed Goose",
+  "marathi_name": "राजहंस",
+  "scientific_name": "Anser indicus",
+  "edition": "cal3",
+  "calendar_label": "March 2027",
+  "photo": {
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Dr. Raju Kasambe",
+    "ref": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_by_Dr._Raju_Kasambe_DSCN7530_(23).jpg",
+    "title": "Bar-headed Goose by Dr. Raju Kasambe DSCN7530 (23).jpg",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Bar-headed Goose (iNaturalist photo 294700826)",
+      "creator": "Renjith Jacob Mathews",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/294700826",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Bar-headed Goose (iNaturalist photo 71758500)",
+      "creator": "Yves Bas",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/71758500",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Bar-headed Goose (iNaturalist sound 1672247)",
+    "creator": "Brenda Black",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/321898055",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=bahgoo&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/bahgoo",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf",
+    "Bird Count India": "https://birdcount.in/migration-map/bahgoo/"
+  }
+}

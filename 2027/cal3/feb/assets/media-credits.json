@@ -1,0 +1,47 @@
+{
+  "bird": "Greater Flamingo",
+  "marathi_name": "मोठा रोहित",
+  "scientific_name": "Phoenicopterus roseus",
+  "edition": "cal3",
+  "calendar_label": "February 2027",
+  "photo": {
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "El Golli Mohamed",
+    "ref": "https://commons.wikimedia.org/wiki/File:Flamant_rose_Thyna009.jpg",
+    "title": "Flamant rose Thyna009.jpg",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Greater Flamingo (iNaturalist photo 327195813)",
+      "creator": "Parth Kansara",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/327195813",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Greater Flamingo (iNaturalist photo 529271244)",
+      "creator": "Gannu03",
+      "licence": "CC BY SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "ref": "https://www.inaturalist.org/photos/529271244",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Greater Flamingo (iNaturalist sound 1705959)",
+    "creator": "Mateusz Bronikowski",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/328920336",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=grefla3&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/grefla3",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf",
+    "Bird Count India": "https://birdcount.in/migration-map/grefla3/"
+  }
+}

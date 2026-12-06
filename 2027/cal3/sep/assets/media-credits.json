@@ -1,0 +1,46 @@
+{
+  "bird": "Purple Sunbird",
+  "marathi_name": "जांभळा सूर्यपक्षी",
+  "scientific_name": "Cinnyris asiaticus",
+  "edition": "cal3",
+  "calendar_label": "September 2027",
+  "photo": {
+    "title": "Purple Sunbird (iNaturalist photo 472425464)",
+    "creator": "Shiva Shenoy",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/472425464",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Purple Sunbird (iNaturalist photo 630658513)",
+      "creator": "Darren Obbard",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/630658513",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Purple Sunbird (iNaturalist photo 178874732)",
+      "creator": "Surabhi Srivastava",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/178874732",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Purple Sunbird (iNaturalist sound 1293845)",
+    "creator": "Sam Hambly",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/259761448",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=pursun4&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/pursun4",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}

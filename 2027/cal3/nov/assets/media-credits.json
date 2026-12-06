@@ -1,0 +1,46 @@
+{
+  "bird": "Ruddy Shelduck",
+  "marathi_name": "चक्रवाक",
+  "scientific_name": "Tadorna ferruginea",
+  "edition": "cal3",
+  "calendar_label": "November 2027",
+  "photo": {
+    "title": "Ruddy Shelduck (iNaturalist photo 364023242)",
+    "creator": "Tristan Jobin",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/photos/364023242",
+    "changes": "Resized for this guide"
+  },
+  "additional_photos": [
+    {
+      "title": "Ruddy Shelduck (iNaturalist photo 177016280)",
+      "creator": "Surabhi Srivastava",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/177016280",
+      "changes": "Resized for this guide"
+    },
+    {
+      "title": "Ruddy Shelduck (iNaturalist photo 62862549)",
+      "creator": "John Brew",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "ref": "https://www.inaturalist.org/photos/62862549",
+      "changes": "Resized for this guide"
+    }
+  ],
+  "audio": {
+    "title": "Ruddy Shelduck (iNaturalist sound 2247739)",
+    "creator": "TonyT",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "ref": "https://www.inaturalist.org/observations/418130279",
+    "changes": "MP3 excerpt, up to 40 seconds"
+  },
+  "online_audio_catalogue": "https://media.ebird.org/catalog?taxonCode=rudshe&mediaType=audio",
+  "facts_sources": {
+    "eBird · Cornell Lab of Ornithology": "https://ebird.org/species/rudshe",
+    "BNHS / Maharashtra Pakshimitra": "https://commons.wikimedia.org/wiki/File:Marathi_Bird_Names_BNHS_and_Maharashtra_Pakshimitra_2016.pdf"
+  }
+}
