@@ -1,6 +1,6 @@
 {
   "bird": "Tickell's Blue Flycatcher",
-  "marathi_name": "टिकेलचा निळा माशीमार",
+  "marathi_name": "निलीमा",
   "scientific_name": "Cyornis tickelliae",
   "edition": "cal3",
   "calendar_label": "Bonus bird 4 of 4",
