@@ -2,7 +2,7 @@
   "month": "April",
   "year": 2027,
   "bird": "Asian Woolly-necked Stork",
-  "marathi_name": "पांढऱ्या मानेचा करकोचा",
+  "marathi_name": "कांडेसर",
   "scientific_name": "Ciconia episcopus",
   "family": "Ciconiidae",
   "checked": "2026-12-04",

@@ -3,7 +3,7 @@
     "folder": "jan",
     "month": "January",
     "bird": "Malabar Pied-Hornbill",
-    "marathi_name": "मलाबारी कवड्या धनेश",
+    "marathi_name": "मलबारी कवड्या धनेश",
     "scientific_name": "Anthracoceros coronatus",
     "ebird": "https://ebird.org/species/maphor1",
     "embedded_recording": true
@@ -21,7 +21,7 @@
     "folder": "mar",
     "month": "March",
     "bird": "Asian Openbill",
-    "marathi_name": "उघड्या चोचीचा करकोचा",
+    "marathi_name": "घोंगल्या फोडा",
     "scientific_name": "Anastomus oscitans",
     "ebird": "https://ebird.org/species/asiope1",
     "embedded_recording": false
@@ -30,7 +30,7 @@
     "folder": "apr",
     "month": "April",
     "bird": "Asian Woolly-necked Stork",
-    "marathi_name": "पांढऱ्या मानेचा करकोचा",
+    "marathi_name": "कांडेसर",
     "scientific_name": "Ciconia episcopus",
     "ebird": "https://ebird.org/species/wonsto1",
     "embedded_recording": false
@@ -48,7 +48,7 @@
     "folder": "jun",
     "month": "June",
     "bird": "Rose-ringed Parakeet",
-    "marathi_name": "कंठी पोपट",
+    "marathi_name": "कंठवाला पोपट",
     "scientific_name": "Psittacula krameri",
     "ebird": "https://ebird.org/species/rorpar",
     "embedded_recording": true
@@ -93,7 +93,7 @@
     "folder": "nov",
     "month": "November",
     "bird": "Grey Francolin",
-    "marathi_name": "राखी तित्तिर",
+    "marathi_name": "राखी तित्तीर",
     "scientific_name": "Ortygornis pondicerianus",
     "ebird": "https://ebird.org/species/gryfra",
     "embedded_recording": true

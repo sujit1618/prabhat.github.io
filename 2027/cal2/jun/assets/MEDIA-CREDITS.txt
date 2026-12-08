@@ -2,7 +2,7 @@
   "month": "June",
   "year": 2027,
   "bird": "Rose-ringed Parakeet",
-  "marathi_name": "कंठी पोपट",
+  "marathi_name": "कंठवाला पोपट",
   "scientific_name": "Psittacula krameri",
   "family": "Psittaculidae",
   "checked": "2026-12-04",

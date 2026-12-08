@@ -1,0 +1,31 @@
+file: bird.jpg
+title: Spotted redshank in chhattisgarh.jpg
+source: https://commons.wikimedia.org/wiki/File:Spotted_redshank_in_chhattisgarh.jpg
+creator: RahulaBirdingNerd
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0
+changes: Resized for the web without cropping.
+
+file: bird-detail.jpg
+title: Dunkler Wasserläufer.jpg
+source: https://commons.wikimedia.org/wiki/File:Dunkler_Wasserl%C3%A4ufer.jpg
+creator: Hobbyfotowiki
+licence: CC0
+licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+changes: Resized for the web without cropping.
+
+file: habitat.jpg
+title: Spotted Redshank by Tisha Mukherjee 11.jpg
+source: https://commons.wikimedia.org/wiki/File:Spotted_Redshank_by_Tisha_Mukherjee_11.jpg
+creator: Tisha Mukherjee
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0
+changes: Resized for the web without cropping.
+
+file: bird-call.mp3
+title: Spotted redshank flight call recorded in December 2018 at Ratnagiri.wav
+source: https://commons.wikimedia.org/wiki/File:Spotted_redshank_flight_call_recorded_in_December_2018_at_Ratnagiri.wav
+creator: Sharadapte
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0
+changes: Complete recording converted to MP3 without trimming.
