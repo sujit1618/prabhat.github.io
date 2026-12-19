@@ -53,32 +53,54 @@
     .editions ul { display: flex; flex-wrap: wrap; column-gap: 1.6rem; }
     .editions a { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 650; text-decoration: none; }
     .editions a:hover { text-decoration: underline; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; padding-bottom: 3rem; }
-    .calendar { padding: clamp(.85rem, 2.5vw, 1.5rem); background: var(--card); border: 1px solid var(--line); border-radius: .45rem; scroll-margin-top: 1rem; }
+    .grid { display: grid; gap: 1.2rem; padding-bottom: 3rem; }
+    .calendar {
+      min-width: 0;
+      padding: clamp(.8rem, 2.5vw, 1.55rem);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: .45rem;
+      scroll-margin-top: 1rem;
+    }
     .calendar:target { outline: 2px solid var(--green); outline-offset: 2px; }
-    h2 { margin-bottom: .85rem; color: var(--green); font-size: 2rem; }
-    .months { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem; }
+    h2 { margin-bottom: 1rem; color: var(--green); font-size: 2rem; }
+    .months { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .65rem; }
     .months a {
       display: flex;
-      min-height: 3.55rem;
+      height: 100%;
       flex-direction: column;
-      justify-content: center;
-      padding: .4rem .25rem;
-      text-align: center;
-      text-decoration: none;
+      padding: .4rem;
       border: 1px solid var(--line);
-      border-radius: .25rem;
-      font-size: .9rem;
+      border-radius: .3rem;
+      text-decoration: none;
+    }
+    .months img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: var(--wash);
+      border-radius: .16rem;
     }
     .months a:hover, .months a:focus-visible { background: var(--wash); border-color: var(--green); }
-    @media (min-width: 65rem) { .months { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .month-label { margin: .5rem .15rem 0; color: var(--muted); font-size: .78rem; }
+    .name { margin: .05rem .15rem .3rem; font-size: .94rem; font-weight: 640; line-height: 1.32; }
+    .months a:hover .name { text-decoration: underline; }
+    .credits { margin-top: .8rem; color: var(--muted); font-size: .8rem; }
+    .credits summary { width: fit-content; padding: .4rem .1rem; cursor: pointer; }
+    .credits ul { margin: .25rem 0 0; padding-left: 1.3rem; }
+    .credits li + li { margin-top: .2rem; }
+    @media (max-width: 59rem) { .months { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     @media (max-width: 44rem) {
-      .hero, .grid { grid-template-columns: minmax(0, 1fr); }
+      .hero { grid-template-columns: minmax(0, 1fr); }
+      .months { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .hero { gap: 1.3rem; }
       .hero img { max-height: 17rem; }
       .editions ul { column-gap: 1rem; }
       .editions a { font-size: .9rem; }
     }
+    @media (max-width: 33rem) { .months { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   </style>
 </head>
 <body>
@@ -109,104 +131,638 @@
     <section class="calendar" id="cal1" aria-labelledby="cal1-title">
       <h2 id="cal1-title">Calendar 1</h2>
       <ul class="months">
-        <li><a href="cal1/jan/">Jan</a></li>
-        <li><a href="cal1/feb/">Feb</a></li>
-        <li><a href="cal1/mar/">Mar</a></li>
-        <li><a href="cal1/apr/">Apr</a></li>
-        <li><a href="cal1/may/">May</a></li>
-        <li><a href="cal1/jun/">Jun</a></li>
-        <li><a href="cal1/jul/">Jul</a></li>
-        <li><a href="cal1/aug/">Aug</a></li>
-        <li><a href="cal1/sep/">Sep</a></li>
-        <li><a href="cal1/oct/">Oct</a></li>
-        <li><a href="cal1/nov/">Nov</a></li>
-        <li><a href="cal1/dec/">Dec</a></li>
+        <li>
+          <a href="cal1/jan/">
+            <img src="cal1/jan/assets/bird.jpg" width="960" height="720" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jan</span>
+            <span class="name">Crested Bunting</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/feb/">
+            <img src="cal1/feb/assets/bird.jpg" width="960" height="587" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Feb</span>
+            <span class="name">Pallid Harrier</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/mar/">
+            <img src="cal1/mar/assets/bird.jpg" width="960" height="960" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Mar</span>
+            <span class="name">Red Avadavat</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/apr/">
+            <img src="cal1/apr/assets/bird.jpg" width="960" height="607" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Apr</span>
+            <span class="name">Common Kingfisher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/may/">
+            <img src="cal1/may/assets/bird.jpg" width="960" height="638" loading="lazy" decoding="async" alt="">
+            <span class="month-label">May</span>
+            <span class="name">Blue-cheeked Bee-eater</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/jun/">
+            <img src="cal1/jun/assets/bird.jpg" width="1000" height="839" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jun</span>
+            <span class="name">Ashy Prinia</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/jul/">
+            <img src="cal1/jul/assets/bird.jpg" width="960" height="640" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jul</span>
+            <span class="name">Black-backed Dwarf Kingfisher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/aug/">
+            <img src="cal1/aug/assets/bird.jpg" width="960" height="720" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Aug</span>
+            <span class="name">Vernal Hanging-Parrot</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/sep/">
+            <img src="cal1/sep/assets/bird.jpg" width="960" height="641" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Sep</span>
+            <span class="name">Common Kestrel</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/oct/">
+            <img src="cal1/oct/assets/bird.jpg" width="960" height="732" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Oct</span>
+            <span class="name">Black-throated Tit</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/nov/">
+            <img src="cal1/nov/assets/bird.jpg" width="960" height="1440" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Nov</span>
+            <span class="name">Indian Paradise-Flycatcher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal1/dec/">
+            <img src="cal1/dec/assets/bird.jpg" width="960" height="672" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Dec</span>
+            <span class="name">Asian Green Bee-eater</span>
+          </a>
+        </li>
       </ul>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul>
+          <li><strong>Crested Bunting</strong> · James Eaton · <a href="https://commons.wikimedia.org/wiki/File:Emberiza_lathami_337784286.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><strong>Pallid Harrier</strong> · Koshy Koshy · <a href="https://commons.wikimedia.org/wiki/File:Pallid_Harrier_Adult_Male_%2846333226825%29.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><strong>Red Avadavat</strong> · Shantanu Kuveskar · <a href="https://commons.wikimedia.org/wiki/File:A_pair_of_Red_avadavat_%28Amandava_amandava%29_Photograph_by_Shantanu_Kuveskar.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Common Kingfisher</strong> · Foundry · <a href="https://commons.wikimedia.org/wiki/File:Kingfisher-bird-863495.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><strong>Blue-cheeked Bee-eater</strong> · Ron Knight · <a href="https://commons.wikimedia.org/wiki/File:Blue-cheeked_Bee-eater_%28Merops_persicus%29_%288079414682%29.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><strong>Ashy Prinia</strong> · Tonynirappathu, colour adjustment by MPF · <a href="https://commons.wikimedia.org/wiki/File:Ashy_prinia_kottayam.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><strong>Black-backed Dwarf Kingfisher</strong> · Drsssuresh1961 · <a href="https://commons.wikimedia.org/wiki/File:007_Black-backed_dwarf_kingfisher.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><strong>Vernal Hanging-Parrot</strong> · Sandeep Gangadharan · <a href="https://commons.wikimedia.org/wiki/File:Vernal_Hanging_Parrot-3.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><strong>Common Kestrel</strong> · Mustang Joe · <a href="https://commons.wikimedia.org/wiki/File:Common_Kestrel_%28Falco_tinnunculus%291.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><strong>Black-throated Tit</strong> · Johnny Wee (Natureatyourbackyard) · <a href="https://commons.wikimedia.org/wiki/File:Black-throated_Tit.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><strong>Indian Paradise-Flycatcher</strong> · Princepauljoy · <a href="https://commons.wikimedia.org/wiki/File:Indian_paradise_flycatcher_feeding_her_newly_born_babies.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li><strong>Asian Green Bee-eater</strong> · Gopinath KARUMALAI; image adjustments by MPF · <a href="https://commons.wikimedia.org/wiki/File:Love_birds_image.jpg">Original photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+        </ul>
+      </details>
     </section>
     <section class="calendar" id="cal2" aria-labelledby="cal2-title">
       <h2 id="cal2-title">Calendar 2</h2>
       <ul class="months">
-        <li><a href="cal2/jan/">Jan</a></li>
-        <li><a href="cal2/feb/">Feb</a></li>
-        <li><a href="cal2/mar/">Mar</a></li>
-        <li><a href="cal2/apr/">Apr</a></li>
-        <li><a href="cal2/may/">May</a></li>
-        <li><a href="cal2/jun/">Jun</a></li>
-        <li><a href="cal2/jul/">Jul</a></li>
-        <li><a href="cal2/aug/">Aug</a></li>
-        <li><a href="cal2/sep/">Sep</a></li>
-        <li><a href="cal2/oct/">Oct</a></li>
-        <li><a href="cal2/nov/">Nov</a></li>
-        <li><a href="cal2/dec/">Dec</a></li>
+        <li>
+          <a href="cal2/jan/">
+            <img src="cal2/jan/assets/bird.jpg" width="1200" height="801" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jan</span>
+            <span class="name">Malabar Pied-Hornbill</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/feb/">
+            <img src="cal2/feb/assets/bird-cover.webp" width="1600" height="1600" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Feb</span>
+            <span class="name">Northern Shoveler</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/mar/">
+            <img src="cal2/mar/assets/bird.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Mar</span>
+            <span class="name">Asian Openbill</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/apr/">
+            <img src="cal2/apr/assets/bird.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Apr</span>
+            <span class="name">Asian Woolly-necked Stork</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/may/">
+            <img src="cal2/may/assets/bird.jpg" width="1200" height="801" loading="lazy" decoding="async" alt="">
+            <span class="month-label">May</span>
+            <span class="name">Scaly-breasted Munia</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/jun/">
+            <img src="cal2/jun/assets/bird.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jun</span>
+            <span class="name">Rose-ringed Parakeet</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/jul/">
+            <img src="cal2/jul/assets/bird.jpg" width="1024" height="768" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jul</span>
+            <span class="name">Black-rumped Flameback</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/aug/">
+            <img src="cal2/aug/assets/bird.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Aug</span>
+            <span class="name">Grey Heron</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/sep/">
+            <img src="cal2/sep/assets/bird.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Sep</span>
+            <span class="name">Spotted Redshank</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/oct/">
+            <img src="cal2/oct/assets/bird.jpg" width="1200" height="1150" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Oct</span>
+            <span class="name">Greater Flamingo</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/nov/">
+            <img src="cal2/nov/assets/bird.jpg" width="1200" height="804" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Nov</span>
+            <span class="name">Grey Francolin</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal2/dec/">
+            <img src="cal2/dec/assets/bird.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Dec</span>
+            <span class="name">Red-whiskered Bulbul</span>
+          </a>
+        </li>
       </ul>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul>
+          <li><strong>Malabar Pied-Hornbill</strong> · Drsssuresh1961 · <a href="https://commons.wikimedia.org/wiki/File:008_(4)_Malabar_pied_hornbill.jpg">Original photo</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+          <li><strong>Northern Shoveler</strong> · Dr Manisha Khismatrao · <a href="Photo supplied for the calendar">Original photo</a></li>
+          <li><strong>Asian Openbill</strong> · Hari K  Patibanda · <a href="https://commons.wikimedia.org/wiki/File:An_Asian_Openbill_Stork_in_Flight_(50523503088).jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+          <li><strong>Asian Woolly-necked Stork</strong> · Drsssuresh1961 · <a href="https://commons.wikimedia.org/wiki/File:00a7_Woolly-necked_stork.jpg">Original photo</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+          <li><strong>Scaly-breasted Munia</strong> · Hari K  Patibanda · <a href="https://commons.wikimedia.org/wiki/File:A_Scaly_Breasted_Munia_Carrying_nesting_material_(51489447199).jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+          <li><strong>Rose-ringed Parakeet</strong> · lonelyshrimp · <a href="https://commons.wikimedia.org/wiki/File:Rose-ringed_parakeet_(33907361984).jpg">Original photo</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+          <li><strong>Black-rumped Flameback</strong> · Sumeet Moghe from Pune, india · <a href="https://commons.wikimedia.org/wiki/File:Dinopium_benghalense_-central_India-8.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+          <li><strong>Grey Heron</strong> · DC10DD · <a href="https://commons.wikimedia.org/wiki/File:Grey_Heron_in_Keoladeo_National_Park.jpg">Original photo</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+          <li><strong>Spotted Redshank</strong> · RahulaBirdingNerd · CC BY-SA 4.0 · Resized, no crop. · <a href="https://commons.wikimedia.org/wiki/File:Spotted_redshank_in_chhattisgarh.jpg">Original photo</a></li>
+          <li><strong>Greater Flamingo</strong> · Bernard Spragg. NZ from Christchurch, New Zealand · <a href="https://commons.wikimedia.org/wiki/File:Greater_Flamingo._(12097145655).jpg">Original photo</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+          <li><strong>Grey Francolin</strong> · Dhruvaraj S · <a href="https://commons.wikimedia.org/wiki/File:Grey_Francolin_or_Grey_Partridge_-_Francolinus_pondicerianus.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+          <li><strong>Red-whiskered Bulbul</strong> · Dr Manisha Khismatrao · <a href="Photo supplied for the calendar">Original photo</a></li>
+        </ul>
+      </details>
     </section>
     <section class="calendar" id="cal3" aria-labelledby="cal3-title">
       <h2 id="cal3-title">Calendar 3</h2>
       <ul class="months">
-        <li><a href="cal3/jan/">Jan</a></li>
-        <li><a href="cal3/feb/">Feb</a></li>
-        <li><a href="cal3/mar/">Mar</a></li>
-        <li><a href="cal3/apr/">Apr</a></li>
-        <li><a href="cal3/may/">May</a></li>
-        <li><a href="cal3/jun/">Jun</a></li>
-        <li><a href="cal3/jul/">Jul</a></li>
-        <li><a href="cal3/aug/">Aug</a></li>
-        <li><a href="cal3/sep/">Sep</a></li>
-        <li><a href="cal3/oct/">Oct</a></li>
-        <li><a href="cal3/nov/">Nov</a></li>
-        <li><a href="cal3/dec/">Dec</a></li>
+        <li>
+          <a href="cal3/jan/">
+            <img src="cal3/jan/assets/bird.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jan</span>
+            <span class="name">Tickell&#39;s Blue Flycatcher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/feb/">
+            <img src="cal3/feb/assets/bird.jpg" width="825" height="1100" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Feb</span>
+            <span class="name">Greater Flamingo</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/mar/">
+            <img src="cal3/mar/assets/bird.jpg" width="1100" height="733" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Mar</span>
+            <span class="name">Bar-headed Goose</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/apr/">
+            <img src="cal3/apr/assets/bird.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Apr</span>
+            <span class="name">Common Kingfisher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/may/">
+            <img src="cal3/may/assets/bird.jpg" width="1100" height="688" loading="lazy" decoding="async" alt="">
+            <span class="month-label">May</span>
+            <span class="name">Indian Peafowl</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/jun/">
+            <img src="cal3/jun/assets/bird.jpg" width="772" height="1024" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jun</span>
+            <span class="name">Scaly-breasted Munia</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/jul/">
+            <img src="cal3/jul/assets/bird.jpg" width="1024" height="708" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jul</span>
+            <span class="name">Indian Roller</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/aug/">
+            <img src="cal3/aug/assets/bird.jpg" width="1100" height="934" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Aug</span>
+            <span class="name">Pheasant-tailed Jacana</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/sep/">
+            <img src="cal3/sep/assets/bird.jpg" width="1024" height="576" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Sep</span>
+            <span class="name">Purple Sunbird</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/oct/">
+            <img src="cal3/oct/assets/bird.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Oct</span>
+            <span class="name">Indian Eagle-Owl</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/nov/">
+            <img src="cal3/nov/assets/bird.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Nov</span>
+            <span class="name">Ruddy Shelduck</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal3/dec/">
+            <img src="cal3/dec/assets/bird.jpg" width="1024" height="768" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Dec</span>
+            <span class="name">Malabar Pied-Hornbill</span>
+          </a>
+        </li>
       </ul>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul>
+          <li><strong>Tickell&#39;s Blue Flycatcher</strong> · sam-rajnikant · <a href="https://www.inaturalist.org/photos/467541069">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Greater Flamingo</strong> · El Golli Mohamed · <a href="https://commons.wikimedia.org/wiki/File:Flamant_rose_Thyna009.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+          <li><strong>Bar-headed Goose</strong> · Dr. Raju Kasambe · <a href="https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_by_Dr._Raju_Kasambe_DSCN7530_(23).jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+          <li><strong>Common Kingfisher</strong> · egorbirder · <a href="https://www.inaturalist.org/photos/588065652">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Indian Peafowl</strong> · Praveenp · <a href="https://commons.wikimedia.org/wiki/File:Indian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG">Original photo</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+          <li><strong>Scaly-breasted Munia</strong> · Sunny Joseph · <a href="https://www.inaturalist.org/photos/402725027">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Indian Roller</strong> · Tejas M · <a href="https://www.inaturalist.org/photos/591298700">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Pheasant-tailed Jacana</strong> · Charles J. Sharp · <a href="https://commons.wikimedia.org/wiki/File:Pheasant-tailed_jacanas_(Hydrophasianus_chirurgus)_pair_cr.jpg">Original photo</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+          <li><strong>Purple Sunbird</strong> · Shiva Shenoy · <a href="https://www.inaturalist.org/photos/472425464">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Indian Eagle-Owl</strong> · Parth Kansara · <a href="https://www.inaturalist.org/photos/327195828">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Ruddy Shelduck</strong> · Tristan Jobin · <a href="https://www.inaturalist.org/photos/364023242">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li><strong>Malabar Pied-Hornbill</strong> · Meghaa · <a href="https://www.inaturalist.org/photos/185164952">Original photo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+        </ul>
+      </details>
     </section>
     <section class="calendar" id="cal4" aria-labelledby="cal4-title">
       <h2 id="cal4-title">Calendar 4</h2>
       <ul class="months">
-        <li><a href="cal4/jan/">Jan</a></li>
-        <li><a href="cal4/feb/">Feb</a></li>
-        <li><a href="cal4/mar/">Mar</a></li>
-        <li><a href="cal4/apr/">Apr</a></li>
-        <li><a href="cal4/may/">May</a></li>
-        <li><a href="cal4/jun/">Jun</a></li>
-        <li><a href="cal4/jul/">Jul</a></li>
-        <li><a href="cal4/aug/">Aug</a></li>
-        <li><a href="cal4/sep/">Sep</a></li>
-        <li><a href="cal4/oct/">Oct</a></li>
-        <li><a href="cal4/nov/">Nov</a></li>
-        <li><a href="cal4/dec/">Dec</a></li>
+        <li>
+          <a href="cal4/jan/">
+            <img src="cal4/jan/assets/hero.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jan</span>
+            <span class="name">Spotted Owlet</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/feb/">
+            <img src="cal4/feb/assets/hero.jpg" width="1024" height="885" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Feb</span>
+            <span class="name">Blue-eared Kingfisher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/mar/">
+            <img src="cal4/mar/assets/hero.jpg" width="1024" height="684" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Mar</span>
+            <span class="name">Indian White-eye</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/apr/">
+            <img src="cal4/apr/assets/hero.jpg" width="1024" height="716" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Apr</span>
+            <span class="name">Purple-rumped Sunbird</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/may/">
+            <img src="cal4/may/assets/hero.jpg" width="1024" height="576" loading="lazy" decoding="async" alt="">
+            <span class="month-label">May</span>
+            <span class="name">Purple Sunbird</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/jun/">
+            <img src="cal4/jun/assets/hero.jpg" width="1002" height="1024" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jun</span>
+            <span class="name">Rufous Woodpecker</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/jul/">
+            <img src="cal4/jul/assets/hero.jpg" width="1024" height="684" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jul</span>
+            <span class="name">Vernal Hanging-Parrot</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/aug/">
+            <img src="cal4/aug/assets/hero.jpg" width="1024" height="847" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Aug</span>
+            <span class="name">White-bellied Sea-Eagle</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/sep/">
+            <img src="cal4/sep/assets/hero.jpg" width="1024" height="652" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Sep</span>
+            <span class="name">White-cheeked Barbet</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/oct/">
+            <img src="cal4/oct/assets/hero.jpg" width="1024" height="708" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Oct</span>
+            <span class="name">White-naped Woodpecker</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/nov/">
+            <img src="cal4/nov/assets/hero.jpg" width="1024" height="902" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Nov</span>
+            <span class="name">White-rumped Shama</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal4/dec/">
+            <img src="cal4/dec/assets/hero.jpg" width="1024" height="961" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Dec</span>
+            <span class="name">Yellow-footed Green-Pigeon</span>
+          </a>
+        </li>
       </ul>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul>
+          <li><strong>Spotted Owlet</strong> · <a href="cal4/photo-sources.html#01-january-spotted-owlet-hero.jpg">Photo source and license</a></li>
+          <li><strong>Blue-eared Kingfisher</strong> · <a href="cal4/photo-sources.html#02-february-blue-eared-kingfisher-hero.jpg">Photo source and license</a></li>
+          <li><strong>Indian White-eye</strong> · <a href="cal4/photo-sources.html#05-may-oriental-white-eye-hero.jpg">Photo source and license</a></li>
+          <li><strong>Purple-rumped Sunbird</strong> · <a href="cal4/photo-sources.html#06-june-purple-rumped-sunbird-hero.jpg">Photo source and license</a></li>
+          <li><strong>Purple Sunbird</strong> · <a href="cal4/photo-sources.html#07-july-purple-sunbird-hero.jpg">Photo source and license</a></li>
+          <li><strong>Rufous Woodpecker</strong> · <a href="cal4/photo-sources.html#08-august-rufous-woodpecker-hero.jpg">Photo source and license</a></li>
+          <li><strong>Vernal Hanging-Parrot</strong> · <a href="cal4/photo-sources.html#09-september-vernal-hanging-parrot-hero.jpg">Photo source and license</a></li>
+          <li><strong>White-bellied Sea-Eagle</strong> · <a href="cal4/photo-sources.html#10-october-white-bellied-sea-eagle-hero.jpg">Photo source and license</a></li>
+          <li><strong>White-cheeked Barbet</strong> · <a href="cal4/photo-sources.html#11-november-white-cheeked-barbet-hero.jpg">Photo source and license</a></li>
+          <li><strong>White-naped Woodpecker</strong> · <a href="cal4/photo-sources.html#12-december-white-naped-woodpecker-hero.jpg">Photo source and license</a></li>
+          <li><strong>White-rumped Shama</strong> · <a href="cal4/photo-sources.html#bonus-1-white-rumped-shama-hero.jpg">Photo source and license</a></li>
+          <li><strong>Yellow-footed Green-Pigeon</strong> · <a href="cal4/photo-sources.html#bonus-2-yellow-footed-green-pigeon-hero.jpg">Photo source and license</a></li>
+        </ul>
+      </details>
     </section>
     <section class="calendar" id="cal5" aria-labelledby="cal5-title">
       <h2 id="cal5-title">Calendar 5</h2>
       <ul class="months">
-        <li><a href="cal5/jan/">Jan</a></li>
-        <li><a href="cal5/feb/">Feb</a></li>
-        <li><a href="cal5/mar/">Mar</a></li>
-        <li><a href="cal5/apr/">Apr</a></li>
-        <li><a href="cal5/may/">May</a></li>
-        <li><a href="cal5/jun/">Jun</a></li>
-        <li><a href="cal5/jul/">Jul</a></li>
-        <li><a href="cal5/aug/">Aug</a></li>
-        <li><a href="cal5/sep/">Sep</a></li>
-        <li><a href="cal5/oct/">Oct</a></li>
-        <li><a href="cal5/nov/">Nov</a></li>
-        <li><a href="cal5/dec/">Dec</a></li>
+        <li>
+          <a href="cal5/jan/">
+            <img src="cal5/jan/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jan</span>
+            <span class="name">Royal Tiger</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/feb/">
+            <img src="cal5/feb/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Feb</span>
+            <span class="name">Crimson Sunbird</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/mar/">
+            <img src="cal5/mar/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Mar</span>
+            <span class="name">Mottled Wood-Owl</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/apr/">
+            <img src="cal5/apr/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Apr</span>
+            <span class="name">Plain Prinia</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/may/">
+            <img src="cal5/may/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">May</span>
+            <span class="name">Gray-headed Fish-Eagle</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/jun/">
+            <img src="cal5/jun/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jun</span>
+            <span class="name">Gray-headed Canary-Flycatcher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/jul/">
+            <img src="cal5/jul/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jul</span>
+            <span class="name">Coppersmith Barbet</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/aug/">
+            <img src="cal5/aug/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Aug</span>
+            <span class="name">Red-headed Vulture</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/sep/">
+            <img src="cal5/sep/assets/hero.jpg" width="577" height="563" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Sep</span>
+            <span class="name">Siberian Stonechat</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/oct/">
+            <img src="cal5/oct/assets/hero.jpg" width="577" height="563" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Oct</span>
+            <span class="name">Greater Coucal</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/nov/">
+            <img src="cal5/nov/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Nov</span>
+            <span class="name">Indian Roller</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal5/dec/">
+            <img src="cal5/dec/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Dec</span>
+            <span class="name">White-throated Kingfisher</span>
+          </a>
+        </li>
       </ul>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul>
+          <li><strong>Royal Tiger</strong> · Dr Abhinav Chandrachud</li>
+          <li><strong>Crimson Sunbird</strong> · Poorvi Kamani</li>
+          <li><strong>Mottled Wood-Owl</strong> · Vaidehi Thakar</li>
+          <li><strong>Plain Prinia</strong> · Dr Abhinav Chandrachud</li>
+          <li><strong>Gray-headed Fish-Eagle</strong> · Vaidehi Thakar</li>
+          <li><strong>Gray-headed Canary-Flycatcher</strong> · Poorvi Kamani</li>
+          <li><strong>Coppersmith Barbet</strong> · Vaidehi Thakar</li>
+          <li><strong>Red-headed Vulture</strong> · Dr Abhinav Chandrachud</li>
+          <li><strong>Siberian Stonechat</strong> · Poorvi Kamani</li>
+          <li><strong>Greater Coucal</strong> · Dr Abhinav Chandrachud</li>
+          <li><strong>Indian Roller</strong> · Poorvi Kamani</li>
+          <li><strong>White-throated Kingfisher</strong> · Vaidehi Thakar</li>
+        </ul>
+      </details>
     </section>
     <section class="calendar" id="cal6" aria-labelledby="cal6-title">
       <h2 id="cal6-title">Calendar 6</h2>
       <ul class="months">
-        <li><a href="cal6/jan/">Jan</a></li>
-        <li><a href="cal6/feb/">Feb</a></li>
-        <li><a href="cal6/mar/">Mar</a></li>
-        <li><a href="cal6/apr/">Apr</a></li>
-        <li><a href="cal6/may/">May</a></li>
-        <li><a href="cal6/jun/">Jun</a></li>
-        <li><a href="cal6/jul/">Jul</a></li>
-        <li><a href="cal6/aug/">Aug</a></li>
-        <li><a href="cal6/sep/">Sep</a></li>
-        <li><a href="cal6/oct/">Oct</a></li>
-        <li><a href="cal6/nov/">Nov</a></li>
-        <li><a href="cal6/dec/">Dec</a></li>
+        <li>
+          <a href="cal6/jan/">
+            <img src="cal6/jan/assets/hero.jpg" width="576" height="563" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jan</span>
+            <span class="name">Ultramarine Flycatcher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/feb/">
+            <img src="cal6/proof-assets/feb-calendar-photo.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Feb</span>
+            <span class="name">Little Pied Flycatcher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/mar/">
+            <img src="cal6/mar/assets/hero.jpg" width="576" height="563" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Mar</span>
+            <span class="name">Common Kingfisher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/apr/">
+            <img src="cal6/apr/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Apr</span>
+            <span class="name">Red-tailed Minla</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/may/">
+            <img src="cal6/may/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">May</span>
+            <span class="name">Nilgiri Flycatcher</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/jun/">
+            <img src="cal6/jun/assets/hero.jpg" width="577" height="563" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jun</span>
+            <span class="name">Lesser Flamingo</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/jul/">
+            <img src="cal6/jul/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Jul</span>
+            <span class="name">Rufous-bellied Niltava</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/aug/">
+            <img src="cal6/aug/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Aug</span>
+            <span class="name">Black-crested Bulbul</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/sep/">
+            <img src="cal6/sep/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Sep</span>
+            <span class="name">Vernal Hanging-Parrot</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/oct/">
+            <img src="cal6/oct/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Oct</span>
+            <span class="name">Crimson Sunbird</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/nov/">
+            <img src="cal6/nov/assets/hero.jpg" width="576" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Nov</span>
+            <span class="name">Golden-fronted Leafbird</span>
+          </a>
+        </li>
+        <li>
+          <a href="cal6/dec/">
+            <img src="cal6/dec/assets/hero.jpg" width="577" height="564" loading="lazy" decoding="async" alt="">
+            <span class="month-label">Dec</span>
+            <span class="name">Rufous-gorgeted Flycatcher</span>
+          </a>
+        </li>
       </ul>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <ul>
+          <li><strong>Ultramarine Flycatcher</strong> · Amod Joshi</li>
+          <li><strong>Little Pied Flycatcher</strong> · Amod Joshi</li>
+          <li><strong>Common Kingfisher</strong> · Amod Joshi</li>
+          <li><strong>Red-tailed Minla</strong> · Amod Joshi</li>
+          <li><strong>Nilgiri Flycatcher</strong> · Amod Joshi</li>
+          <li><strong>Lesser Flamingo</strong> · Amod Joshi</li>
+          <li><strong>Rufous-bellied Niltava</strong> · Amod Joshi</li>
+          <li><strong>Black-crested Bulbul</strong> · Amod Joshi</li>
+          <li><strong>Vernal Hanging-Parrot</strong> · Amod Joshi</li>
+          <li><strong>Crimson Sunbird</strong> · Amod Joshi</li>
+          <li><strong>Golden-fronted Leafbird</strong> · Amod Joshi</li>
+          <li><strong>Rufous-gorgeted Flycatcher</strong> · Amod Joshi</li>
+        </ul>
+      </details>
     </section>
     </div>
   </main>
