@@ -12,11 +12,6 @@
       src: url("cal4/jan/assets/philosopher-regular.woff") format("woff");
       font-display: swap;
     }
-    @font-face {
-      font-family: Palanquin;
-      src: url("cal4/jan/assets/palanquin-regular.woff") format("woff");
-      font-display: swap;
-    }
     :root {
       color-scheme: light;
       --paper: #f5f2eb;
@@ -54,10 +49,10 @@
     figure img { display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; background: var(--wash); border-radius: .35rem; }
     figcaption { margin-top: .45rem; color: var(--muted); font-size: .78rem; }
     .editions { margin-bottom: 1.75rem; border-block: 1px solid var(--line); }
-    .editions ul, .months, .extras ul { list-style: none; padding: 0; margin: 0; }
+    .editions ul, .months { list-style: none; padding: 0; margin: 0; }
     .editions ul { display: flex; flex-wrap: wrap; column-gap: 1.6rem; }
     .editions a { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 650; text-decoration: none; }
-    .editions a:hover, .extras a:hover { text-decoration: underline; }
+    .editions a:hover { text-decoration: underline; }
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; padding-bottom: 3rem; }
     .calendar { padding: clamp(.85rem, 2.5vw, 1.5rem); background: var(--card); border: 1px solid var(--line); border-radius: .45rem; scroll-margin-top: 1rem; }
     .calendar:target { outline: 2px solid var(--green); outline-offset: 2px; }
@@ -76,11 +71,6 @@
       font-size: .9rem;
     }
     .months a:hover, .months a:focus-visible { background: var(--wash); border-color: var(--green); }
-    .months [lang="mr"] { color: var(--muted); font: .9rem/1.4 Palanquin, sans-serif; }
-    .extras { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--line); }
-    .extras h3 { margin: 0; font-size: .8rem; color: var(--muted); }
-    .extras ul { display: flex; flex-wrap: wrap; column-gap: 1rem; }
-    .extras a { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-size: .85rem; }
     @media (min-width: 65rem) { .months { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     @media (max-width: 44rem) {
       .hero, .grid { grid-template-columns: minmax(0, 1fr); }
@@ -119,117 +109,103 @@
     <section class="calendar" id="cal1" aria-labelledby="cal1-title">
       <h2 id="cal1-title">Calendar 1</h2>
       <ul class="months">
-        <li><a href="cal1/jan/"><span>January</span><span lang="mr">जानेवारी</span></a></li>
-        <li><a href="cal1/feb/"><span>February</span><span lang="mr">फेब्रुवारी</span></a></li>
-        <li><a href="cal1/mar/"><span>March</span><span lang="mr">मार्च</span></a></li>
-        <li><a href="cal1/apr/"><span>April</span><span lang="mr">एप्रिल</span></a></li>
-        <li><a href="cal1/may/"><span>May</span><span lang="mr">मे</span></a></li>
-        <li><a href="cal1/jun/"><span>June</span><span lang="mr">जून</span></a></li>
-        <li><a href="cal1/jul/"><span>July</span><span lang="mr">जुलै</span></a></li>
-        <li><a href="cal1/aug/"><span>August</span><span lang="mr">ऑगस्ट</span></a></li>
-        <li><a href="cal1/sep/"><span>September</span><span lang="mr">सप्टेंबर</span></a></li>
-        <li><a href="cal1/oct/"><span>October</span><span lang="mr">ऑक्टोबर</span></a></li>
-        <li><a href="cal1/nov/"><span>November</span><span lang="mr">नोव्हेंबर</span></a></li>
-        <li><a href="cal1/dec/"><span>December</span><span lang="mr">डिसेंबर</span></a></li>
+        <li><a href="cal1/jan/">Jan</a></li>
+        <li><a href="cal1/feb/">Feb</a></li>
+        <li><a href="cal1/mar/">Mar</a></li>
+        <li><a href="cal1/apr/">Apr</a></li>
+        <li><a href="cal1/may/">May</a></li>
+        <li><a href="cal1/jun/">Jun</a></li>
+        <li><a href="cal1/jul/">Jul</a></li>
+        <li><a href="cal1/aug/">Aug</a></li>
+        <li><a href="cal1/sep/">Sep</a></li>
+        <li><a href="cal1/oct/">Oct</a></li>
+        <li><a href="cal1/nov/">Nov</a></li>
+        <li><a href="cal1/dec/">Dec</a></li>
       </ul>
     </section>
     <section class="calendar" id="cal2" aria-labelledby="cal2-title">
       <h2 id="cal2-title">Calendar 2</h2>
       <ul class="months">
-        <li><a href="cal2/jan/"><span>January</span><span lang="mr">जानेवारी</span></a></li>
-        <li><a href="cal2/feb/"><span>February</span><span lang="mr">फेब्रुवारी</span></a></li>
-        <li><a href="cal2/mar/"><span>March</span><span lang="mr">मार्च</span></a></li>
-        <li><a href="cal2/apr/"><span>April</span><span lang="mr">एप्रिल</span></a></li>
-        <li><a href="cal2/may/"><span>May</span><span lang="mr">मे</span></a></li>
-        <li><a href="cal2/jun/"><span>June</span><span lang="mr">जून</span></a></li>
-        <li><a href="cal2/jul/"><span>July</span><span lang="mr">जुलै</span></a></li>
-        <li><a href="cal2/aug/"><span>August</span><span lang="mr">ऑगस्ट</span></a></li>
-        <li><a href="cal2/sep/"><span>September</span><span lang="mr">सप्टेंबर</span></a></li>
-        <li><a href="cal2/oct/"><span>October</span><span lang="mr">ऑक्टोबर</span></a></li>
-        <li><a href="cal2/nov/"><span>November</span><span lang="mr">नोव्हेंबर</span></a></li>
-        <li><a href="cal2/dec/"><span>December</span><span lang="mr">डिसेंबर</span></a></li>
+        <li><a href="cal2/jan/">Jan</a></li>
+        <li><a href="cal2/feb/">Feb</a></li>
+        <li><a href="cal2/mar/">Mar</a></li>
+        <li><a href="cal2/apr/">Apr</a></li>
+        <li><a href="cal2/may/">May</a></li>
+        <li><a href="cal2/jun/">Jun</a></li>
+        <li><a href="cal2/jul/">Jul</a></li>
+        <li><a href="cal2/aug/">Aug</a></li>
+        <li><a href="cal2/sep/">Sep</a></li>
+        <li><a href="cal2/oct/">Oct</a></li>
+        <li><a href="cal2/nov/">Nov</a></li>
+        <li><a href="cal2/dec/">Dec</a></li>
       </ul>
-      <div class="extras">
-        <h3>Alternate pages</h3>
-        <ul>
-          <li><a href="cal2/sep_2/">Black-tailed Godwit (September)</a></li>
-          <li><a href="cal2/dec_2/">Crested Bunting (December)</a></li>
-        </ul>
-      </div>
     </section>
     <section class="calendar" id="cal3" aria-labelledby="cal3-title">
       <h2 id="cal3-title">Calendar 3</h2>
       <ul class="months">
-        <li><a href="cal3/jan/"><span>January</span><span lang="mr">जानेवारी</span></a></li>
-        <li><a href="cal3/feb/"><span>February</span><span lang="mr">फेब्रुवारी</span></a></li>
-        <li><a href="cal3/mar/"><span>March</span><span lang="mr">मार्च</span></a></li>
-        <li><a href="cal3/apr/"><span>April</span><span lang="mr">एप्रिल</span></a></li>
-        <li><a href="cal3/may/"><span>May</span><span lang="mr">मे</span></a></li>
-        <li><a href="cal3/jun/"><span>June</span><span lang="mr">जून</span></a></li>
-        <li><a href="cal3/jul/"><span>July</span><span lang="mr">जुलै</span></a></li>
-        <li><a href="cal3/aug/"><span>August</span><span lang="mr">ऑगस्ट</span></a></li>
-        <li><a href="cal3/sep/"><span>September</span><span lang="mr">सप्टेंबर</span></a></li>
-        <li><a href="cal3/oct/"><span>October</span><span lang="mr">ऑक्टोबर</span></a></li>
-        <li><a href="cal3/nov/"><span>November</span><span lang="mr">नोव्हेंबर</span></a></li>
-        <li><a href="cal3/dec/"><span>December</span><span lang="mr">डिसेंबर</span></a></li>
+        <li><a href="cal3/jan/">Jan</a></li>
+        <li><a href="cal3/feb/">Feb</a></li>
+        <li><a href="cal3/mar/">Mar</a></li>
+        <li><a href="cal3/apr/">Apr</a></li>
+        <li><a href="cal3/may/">May</a></li>
+        <li><a href="cal3/jun/">Jun</a></li>
+        <li><a href="cal3/jul/">Jul</a></li>
+        <li><a href="cal3/aug/">Aug</a></li>
+        <li><a href="cal3/sep/">Sep</a></li>
+        <li><a href="cal3/oct/">Oct</a></li>
+        <li><a href="cal3/nov/">Nov</a></li>
+        <li><a href="cal3/dec/">Dec</a></li>
       </ul>
     </section>
     <section class="calendar" id="cal4" aria-labelledby="cal4-title">
       <h2 id="cal4-title">Calendar 4</h2>
       <ul class="months">
-        <li><a href="cal4/jan/"><span>January</span><span lang="mr">जानेवारी</span></a></li>
-        <li><a href="cal4/feb/"><span>February</span><span lang="mr">फेब्रुवारी</span></a></li>
-        <li><a href="cal4/mar/"><span>March</span><span lang="mr">मार्च</span></a></li>
-        <li><a href="cal4/apr/"><span>April</span><span lang="mr">एप्रिल</span></a></li>
-        <li><a href="cal4/may/"><span>May</span><span lang="mr">मे</span></a></li>
-        <li><a href="cal4/jun/"><span>June</span><span lang="mr">जून</span></a></li>
-        <li><a href="cal4/jul/"><span>July</span><span lang="mr">जुलै</span></a></li>
-        <li><a href="cal4/aug/"><span>August</span><span lang="mr">ऑगस्ट</span></a></li>
-        <li><a href="cal4/sep/"><span>September</span><span lang="mr">सप्टेंबर</span></a></li>
-        <li><a href="cal4/oct/"><span>October</span><span lang="mr">ऑक्टोबर</span></a></li>
-        <li><a href="cal4/nov/"><span>November</span><span lang="mr">नोव्हेंबर</span></a></li>
-        <li><a href="cal4/dec/"><span>December</span><span lang="mr">डिसेंबर</span></a></li>
+        <li><a href="cal4/jan/">Jan</a></li>
+        <li><a href="cal4/feb/">Feb</a></li>
+        <li><a href="cal4/mar/">Mar</a></li>
+        <li><a href="cal4/apr/">Apr</a></li>
+        <li><a href="cal4/may/">May</a></li>
+        <li><a href="cal4/jun/">Jun</a></li>
+        <li><a href="cal4/jul/">Jul</a></li>
+        <li><a href="cal4/aug/">Aug</a></li>
+        <li><a href="cal4/sep/">Sep</a></li>
+        <li><a href="cal4/oct/">Oct</a></li>
+        <li><a href="cal4/nov/">Nov</a></li>
+        <li><a href="cal4/dec/">Dec</a></li>
       </ul>
-      <div class="extras">
-        <h3>Bonus pages</h3>
-        <ul>
-          <li><a href="cal4/bonus-1/">Coppersmith Barbet</a></li>
-          <li><a href="cal4/bonus-2/">Great Hornbill</a></li>
-        </ul>
-      </div>
     </section>
     <section class="calendar" id="cal5" aria-labelledby="cal5-title">
       <h2 id="cal5-title">Calendar 5</h2>
       <ul class="months">
-        <li><a href="cal5/jan/"><span>January</span><span lang="mr">जानेवारी</span></a></li>
-        <li><a href="cal5/feb/"><span>February</span><span lang="mr">फेब्रुवारी</span></a></li>
-        <li><a href="cal5/mar/"><span>March</span><span lang="mr">मार्च</span></a></li>
-        <li><a href="cal5/apr/"><span>April</span><span lang="mr">एप्रिल</span></a></li>
-        <li><a href="cal5/may/"><span>May</span><span lang="mr">मे</span></a></li>
-        <li><a href="cal5/jun/"><span>June</span><span lang="mr">जून</span></a></li>
-        <li><a href="cal5/jul/"><span>July</span><span lang="mr">जुलै</span></a></li>
-        <li><a href="cal5/aug/"><span>August</span><span lang="mr">ऑगस्ट</span></a></li>
-        <li><a href="cal5/sep/"><span>September</span><span lang="mr">सप्टेंबर</span></a></li>
-        <li><a href="cal5/oct/"><span>October</span><span lang="mr">ऑक्टोबर</span></a></li>
-        <li><a href="cal5/nov/"><span>November</span><span lang="mr">नोव्हेंबर</span></a></li>
-        <li><a href="cal5/dec/"><span>December</span><span lang="mr">डिसेंबर</span></a></li>
+        <li><a href="cal5/jan/">Jan</a></li>
+        <li><a href="cal5/feb/">Feb</a></li>
+        <li><a href="cal5/mar/">Mar</a></li>
+        <li><a href="cal5/apr/">Apr</a></li>
+        <li><a href="cal5/may/">May</a></li>
+        <li><a href="cal5/jun/">Jun</a></li>
+        <li><a href="cal5/jul/">Jul</a></li>
+        <li><a href="cal5/aug/">Aug</a></li>
+        <li><a href="cal5/sep/">Sep</a></li>
+        <li><a href="cal5/oct/">Oct</a></li>
+        <li><a href="cal5/nov/">Nov</a></li>
+        <li><a href="cal5/dec/">Dec</a></li>
       </ul>
     </section>
     <section class="calendar" id="cal6" aria-labelledby="cal6-title">
       <h2 id="cal6-title">Calendar 6</h2>
       <ul class="months">
-        <li><a href="cal6/jan/"><span>January</span><span lang="mr">जानेवारी</span></a></li>
-        <li><a href="cal6/feb/"><span>February</span><span lang="mr">फेब्रुवारी</span></a></li>
-        <li><a href="cal6/mar/"><span>March</span><span lang="mr">मार्च</span></a></li>
-        <li><a href="cal6/apr/"><span>April</span><span lang="mr">एप्रिल</span></a></li>
-        <li><a href="cal6/may/"><span>May</span><span lang="mr">मे</span></a></li>
-        <li><a href="cal6/jun/"><span>June</span><span lang="mr">जून</span></a></li>
-        <li><a href="cal6/jul/"><span>July</span><span lang="mr">जुलै</span></a></li>
-        <li><a href="cal6/aug/"><span>August</span><span lang="mr">ऑगस्ट</span></a></li>
-        <li><a href="cal6/sep/"><span>September</span><span lang="mr">सप्टेंबर</span></a></li>
-        <li><a href="cal6/oct/"><span>October</span><span lang="mr">ऑक्टोबर</span></a></li>
-        <li><a href="cal6/nov/"><span>November</span><span lang="mr">नोव्हेंबर</span></a></li>
-        <li><a href="cal6/dec/"><span>December</span><span lang="mr">डिसेंबर</span></a></li>
+        <li><a href="cal6/jan/">Jan</a></li>
+        <li><a href="cal6/feb/">Feb</a></li>
+        <li><a href="cal6/mar/">Mar</a></li>
+        <li><a href="cal6/apr/">Apr</a></li>
+        <li><a href="cal6/may/">May</a></li>
+        <li><a href="cal6/jun/">Jun</a></li>
+        <li><a href="cal6/jul/">Jul</a></li>
+        <li><a href="cal6/aug/">Aug</a></li>
+        <li><a href="cal6/sep/">Sep</a></li>
+        <li><a href="cal6/oct/">Oct</a></li>
+        <li><a href="cal6/nov/">Nov</a></li>
+        <li><a href="cal6/dec/">Dec</a></li>
       </ul>
     </section>
     </div>
