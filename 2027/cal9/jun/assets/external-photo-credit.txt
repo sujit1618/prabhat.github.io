@@ -1,0 +1,6 @@
+Photo: Common House Finch on Branch.jpg
+Author: Mathieu Landretti
+Source: https://commons.wikimedia.org/wiki/File:Common_House_Finch_on_Branch.jpg
+License: CC BY-SA 4.0
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: resized and encoded as JPEG for web display.

@@ -1,0 +1,6 @@
+Photo: Swainson's Hawk.jpg
+Author: Peter Wallack
+Source: https://commons.wikimedia.org/wiki/File:Swainson%27s_Hawk.jpg
+License: CC BY-SA 3.0
+License URL: https://creativecommons.org/licenses/by-sa/3.0/
+Changes: resized and encoded as JPEG for web display.

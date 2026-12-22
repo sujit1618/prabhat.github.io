@@ -1,0 +1,6 @@
+Photo: Crested caracara king ranch 4.8.23 DSC 6994-topaz-denoiseraw.jpg
+Author: lwolfartist
+Source: https://commons.wikimedia.org/wiki/File:Crested_caracara_king_ranch_4.8.23_DSC_6994-topaz-denoiseraw.jpg
+License: CC BY 2.0
+License URL: https://creativecommons.org/licenses/by/2.0/
+Changes: resized and encoded as JPEG for web display.

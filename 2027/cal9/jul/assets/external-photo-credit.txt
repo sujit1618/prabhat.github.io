@@ -1,0 +1,6 @@
+Photo: Blue jay (2019).jpg
+Author: lwolfartist
+Source: https://commons.wikimedia.org/wiki/File:Blue_jay_(2019).jpg
+License: CC BY 2.0
+License URL: https://creativecommons.org/licenses/by/2.0/
+Changes: resized and encoded as JPEG for web display.
